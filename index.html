@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Conversor de Monedas - Prueba</title>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Conversor CLP → Moneda</h1>
+
+    <section class="card">
+      <label for="amount">Monto en pesos chilenos (CLP)</label>
+      <input id="amount" type="number" min="0" placeholder="ej. 10000" />
+
+      <label for="currency">Moneda a convertir</label>
+      <select id="currency">
+        <!-- se llena -->
+      </select>
+
+      <button id="convertBtn">Convertir</button>
+
+      <div id="result" class="result" aria-live="polite"></div>
+      <div id="error" class="error" aria-live="polite"></div>
+    </section>
+
+    <section class="card">
+      <h2>Historial (últimos 10 días)</h2>
+      <canvas id="historyChart" width="600" height="300"></canvas>
+    </section>
+
+    <footer class="attribution">
+      Datos: <a href="https://mindicador.cl/api/" target="_blank" rel="noopener">mindicador.cl/api</a>
+    </footer>
+  </main>
+
+  <!-- JS -->
+  <script type="module" src="./assets/js/fetchData.js"></script>
+  <script type="module" src="./assets/js/chartHandler.js"></script>
+  <script type="module" src="./assets/js/main.js"></script>
+</body>
+</html>

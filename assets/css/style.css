@@ -1,0 +1,69 @@
+:root{
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --accent:#1f6feb;
+  --muted:#6b7280;
+  --danger:#b91c1c;
+  --shadow: 0 6px 18px rgba(15,23,42,0.08);
+  font-family: Inter, Roboto, system-ui, -apple-system, "Segoe UI", Arial;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#0f172a;
+  line-height:1.4;
+  padding:32px;
+}
+
+.container{
+  max-width:920px;
+  margin:0 auto;
+}
+
+h1{font-size:1.6rem;margin-bottom:10px}
+.card{
+  background:var(--card);
+  padding:18px;
+  border-radius:12px;
+  box-shadow:var(--shadow);
+  margin-bottom:18px;
+}
+
+label{display:block;margin-top:12px;color:var(--muted);font-size:0.9rem}
+input[type="number"], select{
+  width:100%;
+  padding:10px 12px;
+  margin-top:6px;
+  border-radius:8px;
+  border:1px solid #e6e9ef;
+  font-size:1rem;
+}
+
+button{
+  margin-top:14px;
+  padding:10px 16px;
+  background:var(--accent);
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+button:active{transform:translateY(1px)}
+
+.result{
+  margin-top:12px;
+  font-size:1.1rem;
+  font-weight:600;
+}
+
+.error{
+  margin-top:8px;
+  color:var(--danger);
+  font-weight:600;
+}
+
+.attribution{font-size:0.85rem;color:var(--muted);margin-top:8px}
